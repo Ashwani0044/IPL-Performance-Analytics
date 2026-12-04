@@ -1,0 +1,64 @@
+IPL DATA QUALITY REPORT
+========================================
+
+Matches records: 1024
+Delivery records: 243815
+
+Remaining match duplicates: 0
+Remaining delivery duplicates: 0
+
+Super Over deliveries: 161
+
+Missing values in Matches:
+venue                 0
+umpire2               0
+winner_runs         561
+date                  0
+method             1008
+reserve_umpire       24
+winner               19
+city                 51
+balls_per_over        0
+outcome            1005
+match_number         62
+match_referee         0
+team1                 0
+eliminator         1010
+date1              1022
+gender                0
+team2                 0
+winner_wickets      482
+toss_winner           0
+toss_decision         0
+date2              1022
+tv_umpire             3
+season                0
+umpire1               0
+event                 0
+neutralvenue        947
+player_of_match       5
+matchid               0
+
+Missing values in Deliveries:
+matchid                  0
+inning                   0
+over_ball                0
+over                     0
+ball                     0
+batting_team             0
+bowling_team             0
+batsman                  0
+non_striker              0
+bowler                   0
+batsman_runs             0
+extras                   0
+iswide                   0
+isnoball                 0
+byes                     0
+legbyes                  0
+penalty                  0
+dismissal_kind      231748
+player_dismissed    231748
+date                     0
+is_super_over            0
+total_runs               0
