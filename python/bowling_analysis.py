@@ -2,7 +2,7 @@ import pandas as pd
 import numpy as np
 
 # --------------------------------------------------
-# 1. LOAD CLEANED DATA
+# LOAD CLEANED DATA
 # --------------------------------------------------
 
 deliveries = pd.read_csv("data/cleaned/deliveries_cleaned.csv")
@@ -18,7 +18,7 @@ deliveries = deliveries.merge(matches, on="matchid", how="left")
 
 
 # --------------------------------------------------
-# 2. CALCULATE BOWLING METRICS PER DELIVERY
+# CALCULATE BOWLING METRICS PER DELIVERY
 # --------------------------------------------------
 
 # A legal delivery is neither a wide nor a no-ball.
@@ -55,7 +55,7 @@ deliveries["bowler_wicket"] = (
 
 
 # --------------------------------------------------
-# 3. CALCULATE BOWLING STATISTICS PER INNINGS
+# CALCULATE BOWLING STATISTICS PER INNINGS
 # --------------------------------------------------
 
 innings_stats = deliveries.groupby(
@@ -69,7 +69,7 @@ innings_stats = deliveries.groupby(
 
 
 # --------------------------------------------------
-# 4. CALCULATE SEASON-WISE BOWLING STATISTICS
+# CALCULATE SEASON-WISE BOWLING STATISTICS
 # --------------------------------------------------
 
 season_stats = innings_stats.groupby(
@@ -116,7 +116,7 @@ season_stats["season_rank"] = (
 
 
 # --------------------------------------------------
-# 5. CALCULATE OVERALL BOWLING STATISTICS
+# CALCULATE OVERALL BOWLING STATISTICS
 # --------------------------------------------------
 
 overall_stats = innings_stats.groupby(
@@ -160,7 +160,7 @@ overall_stats["overall_rank"] = (
 
 
 # --------------------------------------------------
-# 6. ROUND DECIMAL VALUES
+# ROUND DECIMAL VALUES
 # --------------------------------------------------
 
 for df in [season_stats, overall_stats]:
@@ -172,7 +172,7 @@ for df in [season_stats, overall_stats]:
 
 
 # --------------------------------------------------
-# 7. SORT AND SAVE RESULTS
+# SORT AND SAVE RESULTS
 # --------------------------------------------------
 
 season_stats = season_stats.sort_values(
@@ -197,7 +197,7 @@ overall_stats.to_csv(
 
 
 # --------------------------------------------------
-# 8. DISPLAY TOP PERFORMERS
+# DISPLAY TOP PERFORMERS
 # --------------------------------------------------
 
 print("\n========== TOP 10 BOWLERS OVERALL ==========\n")
